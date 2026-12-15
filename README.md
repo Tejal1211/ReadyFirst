@@ -41,7 +41,7 @@ Dashboard → **Run Kurla monsoon trauma demo**. Needs: trauma + ICU, rain: heav
 - The ranking shows the true best choice with a plain-language explanation. Then: send a pre-alert → Simulate/record decline → the next eligible hospital is recommended → approve dispatch.
 - Try Hospital network: toggle ICU beds or specialists and watch the ranking change.
 
-## Scoring
+# Scoring
 - **Eligibility**: hospital must have every required capability (else listed as ineligible with reason).
 - **ETA**: OSRM route time × simulated time-of-day traffic × rain slowdown × monsoon-zone penalty for zones the route crosses. Best of up to 3 OSRM alternatives is recommended. If OSRM is unreachable, a labelled straight-line estimate is used.
 - **P(accept)**: 0.95 reduced for missing specialist (×0.35), no ICU (×0.4), no trauma bay (×0.5), load; stale data (>90 min) regresses toward 50%. Data confidence = `max(0.3, 1 − age/90)`.
