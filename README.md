@@ -6,7 +6,7 @@ Decision support for ambulance dispatchers: pick the hospital with the lowest **
 > A human dispatcher must approve every dispatch. The tool is advisory, never blocks or delays dispatch, and never replaces clinical judgment.
 
 ## Structure
-```
+
 readyfirst/
 ├── backend/            FastAPI + SQLite
 │   ├── main.py         REST API, validation, audit events
