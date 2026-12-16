@@ -15,7 +15,7 @@ readyfirst/
 │   └── .env.example
 └── frontend/           React + Vite + Tailwind + Leaflet/OpenStreetMap
     └── src/ App.jsx (6 pages), MapView.jsx, api.js
-```
+
 
 ## Setup
 **Backend** (Python 3.10+)
